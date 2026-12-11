@@ -35,7 +35,7 @@ public class TaskController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public Task create(@Valid @RequestBody Task task) {
-        task.setId(null); // el ID siempre lo genera la base de datos
+        task.setId(null);
         return repository.save(task);
     }
 

@@ -35,7 +35,6 @@ public class Task {
     @Column(nullable = false)
     private String status;
 
-    // Campos propios del planificador (opcionales, con valor por defecto)
     private String priority = "media";
 
     private String category = "personal";

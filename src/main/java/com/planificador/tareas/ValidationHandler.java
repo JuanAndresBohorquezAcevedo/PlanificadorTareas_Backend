@@ -9,7 +9,6 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-/** Devuelve un 400 con el mensaje de cada campo que no pasó la validación. */
 @RestControllerAdvice
 public class ValidationHandler {
 
